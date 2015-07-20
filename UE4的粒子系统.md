@@ -1,0 +1,1 @@
+ParticleSystem是总的入口和管理器，下面分为N个ParticleLODLevel，内含不同发射器Emitter，还有就是组件列表ParticleModules。内置的组件很多，可以实现很多炫酷效果。
